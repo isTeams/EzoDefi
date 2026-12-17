@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+	<value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+	<value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+	<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+	<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ExpressionVide" xml:space="preserve"><value>Expression cannot be empty.</value></data>
+  <data name="DivisionParZero" xml:space="preserve"><value>Division by zero.</value></data>
+  <data name="ParentheseOuvranteAttendueApresFonction" xml:space="preserve"><value>Opening parenthesis expected after function name.</value></data>
+  <data name="ParentheseFermanteAttendueApresArgument" xml:space="preserve"><value>Closing parenthesis expected after function argument.</value></data>
+  <data name="ParentheseFermanteManquante" xml:space="preserve"><value>Missing closing parenthesis.</value></data>
+  <data name="RacineCarreeValeurNegativeNonSupportee" xml:space="preserve"><value>sqrt() does not support negative values.</value></data>
+  <data name="NombreInvalidePlusieursPoints" xml:space="preserve"><value>Invalid number: multiple decimal points.</value></data>
+  <data name="NombreInvalidePointSeul" xml:space="preserve"><value>Invalid number: standalone '.'.</value></data>
+  <data name="FormatJetonInattendu" xml:space="preserve"><value>Unexpected token: '{0}'.</value></data>
+  <data name="FormatFonctionInconnue" xml:space="preserve"><value>Unknown function: '{0}'.</value></data>
+  <data name="FormatExpressionInvalidePresDe" xml:space="preserve"><value>Invalid expression near '{0}'.</value></data>
+  <data name="FormatCaractereInvalide" xml:space="preserve"><value>Invalid character: '{0}'.</value></data>
+  <data name="FormatNombreInvalide" xml:space="preserve"><value>Invalid number: '{0}'.</value></data>
+</root>
