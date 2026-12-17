@@ -49,7 +49,7 @@ L'injection est faite par constructeur au niveau du point d'entrée de la consol
 Depuis la racine du dépôt:
 
 ```powershell
-dotnet run --project .\CalculatorConsole\CalculatorConsole.csproj -- --culture fr-CA "2^8*5-1"
+dotnet run --project .\CalculatorConsole\CalculatorConsole.csproj --culture fr-CA "2^8*5-1"
 ```
 
 Mode interactif:
@@ -63,7 +63,7 @@ Le programme vous demandera d'abord la langue (`fr-CA`/`fr` ou `en-US`/`en`), pu
 Forcer la langue en anglais:
 
 ```powershell
-dotnet run --project .\CalculatorConsole\CalculatorConsole.csproj -- --culture en-US "1/0"
+dotnet run --project .\CalculatorConsole\CalculatorConsole.csproj --culture en-US "1/0"
 ```
 
 ### Tests unitaires (xUnit)
